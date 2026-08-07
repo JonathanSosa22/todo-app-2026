@@ -1,0 +1,96 @@
+.footerWrapper {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.statsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.clearBtn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.8rem;
+  text-decoration: underline;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.clearBtn:hover {
+  color: var(--text-main);
+}
+
+/* Barra inferior con las leyendas de colores y prioridades */
+.legendRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.7rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 15px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.legendGroup {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Puntos indicadores para las categorías */
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dotWork {
+  background-color: var(--cat-work);
+}
+.dotPersonal {
+  background-color: var(--cat-personal);
+}
+.dotHealth {
+  background-color: var(--cat-health);
+}
+.dotLearning {
+  background-color: var(--cat-learning);
+}
+
+.prioHigh {
+  color: var(--prio-high);
+}
+.prioMedium {
+  color: var(--prio-medium);
+}
+.prioLow {
+  color: var(--cat-work); /* O un color azulado/gris que prefieras */
+}
+
+@media (max-width: 480px) {
+  .legendRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .legendGroup {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}

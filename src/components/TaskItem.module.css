@@ -1,0 +1,109 @@
+.taskCard {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.taskCard:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Franja vertical de color a la izquierda (usaremos data-attributes o clases) */
+.taskCard::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+}
+
+.borderWork::before {
+  background-color: var(--cat-work);
+}
+.borderPersonal::before {
+  background-color: var(--cat-personal);
+}
+.borderHealth::before {
+  background-color: var(--cat-health);
+}
+.borderLearning::before {
+  background-color: var(--cat-learning);
+}
+
+.leftContent {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--cat-personal);
+  cursor: pointer;
+}
+
+.taskInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.taskTitle {
+  font-size: 0.95rem;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.completedText {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.taskDetails {
+  display: flex;
+  gap: 10px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.catWork {
+  color: var(--cat-work);
+}
+.catPersonal {
+  color: var(--cat-personal);
+}
+.catHealth {
+  color: var(--cat-health);
+}
+.catLearning {
+  color: var(--cat-learning);
+}
+
+.priorityHigh {
+  color: var(--prio-high);
+}
+
+.taskDate {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.priorityHigh {
+  color: var(--prio-high);
+}
+.priorityMedium {
+  color: var(--prio-medium);
+}
+.priorityLow {
+  color: var(--cat-work); /* O el color que prefieras para la prioridad baja */
+}

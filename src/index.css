@@ -1,0 +1,63 @@
+/* Importamos una fuente limpia y moderna como Inter */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* Definición de Variables de Color y Estilos Globales */
+:root {
+  /* Fondos */
+  --bg-main: #121212;
+  --bg-card: #18181b;
+  --bg-input: #1f1f23;
+  --border-color: #27272a;
+
+  /* Textos */
+  --text-main: #ffffff;
+  --text-muted: #a1a1aa;
+
+  /* Colores de Categorías (Badges y Bordes) */
+  --cat-work: #3b82f6; /* Azul */
+  --cat-personal: #a3e635; /* Verde Lima */
+  --cat-health: #ef4444; /* Rojo */
+  --cat-learning: #a855f7; /* Morado / Violeta */
+
+  /* Prioridades */
+  --prio-high: #ef4444; /* (!!!) Rojo */
+  --prio-medium: #f59e0b; /* (!!) Amarillo / Naranja */
+  --prio-low: #3b82f6; /* (!) Azul */
+}
+
+/* Reset básico para asegurar que todo luzca ordenado */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px 10px;
+}
+
+/* Contenedor principal de la App para centrarla */
+#root {
+  width: 100%;
+  max-width: 650px;
+}
+
+/* Utilidad opcional para el fondo con sutil grilla (inspirada en la imagen) */
+.app-container {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+  padding: 15px; /* Padding interno para que el contenido no pegue contra los bordes de la grilla */
+  border-radius: 16px;
+  width: 100%;
+}

@@ -1,0 +1,123 @@
+.filterContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 0.85rem;
+  gap: 12px;
+}
+
+.statusGroup {
+  display: flex;
+  gap: 6px;
+}
+
+.statusBtn {
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.statusBtn:hover,
+.dotFilterAll:hover {
+  color: var(--text-main);
+  border-color: var(--text-muted);
+}
+
+.statusActive {
+  border-color: var(--text-main);
+  color: var(--text-main);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.categoryDotsGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dotFilterAll {
+  color: var(--text-main);
+  background: none;
+  border: 1px solid var(--border-color);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.colorDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.colorDot:hover {
+  transform: scale(1.2);
+}
+
+/* Colores específicos para los puntos de la derecha */
+.dotWork {
+  background-color: var(--cat-work);
+}
+.dotPersonal {
+  background-color: var(--cat-personal);
+}
+.dotHealth {
+  background-color: var(--cat-health);
+}
+.dotLearning {
+  background-color: var(--cat-learning);
+}
+
+.dotActive {
+  transform: scale(1.3);
+  box-shadow: 0 0 0 2px var(--text-main);
+}
+
+@media (max-width: 480px) {
+  .filterContainer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .statusGroup,
+  .categoryDotsGroup {
+    justify-content: space-between;
+  }
+}
+
+/* Media Query optimizada para celulares */
+@media (max-width: 480px) {
+  .filterContainer {
+    flex-direction: column;
+    align-items: stretch; /* Ocupa todo el ancho disponible uniformemente */
+    gap: 10px;
+  }
+
+  .statusGroup {
+    justify-content: space-between; /* Distribuye los 3 botones de estado prolijamente de lado a lado */
+  }
+
+  .statusBtn {
+    flex: 1; /* Hace que los botones de estado compartan el mismo espacio equitativamente */
+    text-align: center;
+    padding: 8px 4px;
+    font-size: 0.75rem;
+  }
+
+  .categoryDotsGroup {
+    justify-content: space-between; /* Distribuye los puntos de colores de forma pareja abajo */
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 10px 14px;
+    border-radius: 8px;
+  }
+}

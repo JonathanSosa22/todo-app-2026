@@ -1,0 +1,129 @@
+.inputContainer {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.textInput {
+  width: 100%;
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: var(--text-main);
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.textInput::placeholder {
+  color: var(--text-muted);
+}
+
+.controlsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.categoriesGroup {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.prioritiesGroup {
+  display: flex;
+  gap: 8px;
+}
+
+/* Estilo base para los botones de categoría y prioridad */
+
+.categoryBtn,
+.priorityBtn {
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.categoryBtn:hover,
+.priorityBtn:hover {
+  border-color: var(--text-muted);
+  color: var(--text-main);
+}
+
+.priorityActiveHigh {
+  border-color: var(--prio-high);
+  color: var(--prio-high);
+}
+
+.priorityActiveMedium {
+  border-color: var(--prio-medium);
+  color: var(--prio-medium);
+}
+
+.priorityActiveLow {
+  border-color: var(--cat-work);
+  color: var(--cat-work);
+}
+
+.btnContainerPriorityAdd {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Clase para el botón activo/seleccionado */
+
+.categoryActive {
+  border-color: var(--cat-personal);
+  color: var(--text-main);
+}
+
+.priorityActive {
+  border-color: var(--prio-high);
+  color: var(--prio-high);
+}
+
+.addBtn {
+  background-color: var(--bg-input);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.addBtn:hover {
+  background-color: var(--border-color);
+}
+
+/* Media Query para pantallas chicas (Celulares) */
+@media (max-width: 480px) {
+  .controlsRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .categoriesGroup,
+  .prioritiesGroup {
+    justify-content: space-between;
+  }
+
+  .addBtn {
+    width: 100%; /* Botón de agregar ancho completo en celulares para fácil toque */
+  }
+}
